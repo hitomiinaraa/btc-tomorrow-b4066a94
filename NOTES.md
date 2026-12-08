@@ -1,0 +1,26 @@
+# BTC Tomorrow — candidate calls and tournament
+
+## Live anchor (checked 2026-12-08 ~07:41 WIB)
+- BTC ≈ $47,800 (CoinGlass $47,854.1 at 07:35 UTC+8 / 06:35 WIB; Finnhub/Binance $47,050.69 at 00:38 UTC / 07:38 WIB; Bybit/CoinGecko $47,797 at 07:39 UTC; range across sources $47,100–$47,900).
+- Context: Dec 7 daily range $45,850–$48,767, close $47,185; Saturday Dec 5 low $40,875 after a >25% crash from Tuesday's close; Dec 7 up ~7% on the rebound. CoinEdition: rebound linked to the Anthropic–OpenAI joint statement easing AI-security fears. Key levels: resistance $48,767 (Dec 7 high) then $50,000 (round number, lost Friday); support $45,850 (Dec 7 low), $45,000, $40,875 (Saturday low).
+
+## Candidates (all original, 1–2 sentences, ≤400 chars)
+1. Long $50k, relief rebound: "Tomorrow BTC runs to $50,000 as the relief rebound off Saturday's $40,875 washout keeps squeezing shorts, after the Anthropic-OpenAI statement cleared the AI-security fear that triggered the crash. The call is dead on a daily close below $45,850, the December 7 low."
+2. Long $52k, short squeeze: "Tomorrow BTC squeezes to $52,000 as shorts who piled in during the crash to $40,875 are forced to cover into a thin Monday book. The call is dead if BTC trades below $46,000 at any point tomorrow."
+3. Fade to $44k, rejection: "Tomorrow BTC fades to $44,000 after the rebound stalls at the December 7 high of $48,767, with dip buyers exhausted and the crash's forced sellers still working through. The call is dead if BTC closes above $49,000."
+4. Long $49,500, dip buying: "Tomorrow BTC climbs to $49,500 as institutional dip buyers keep absorbing supply after the $40,875 flush, defending every pullback toward $46,500. The call is dead on a daily close below $46,500."
+5. Short $42k, dead-cat bounce: "Tomorrow BTC gives back the rebound and falls to $42,000, because the bounce off $40,875 was a dead-cat rally with no fresh buyers above $48,000. The call is dead if BTC closes above $49,000."
+6. Long $50k, $48k breakout: "Tomorrow BTC breaks $50,000 after holding above the $48,000 breakout it printed Monday morning, with momentum buyers chasing the reclaim of the round number. The call is dead if BTC falls back below $47,000."
+7. Long $51k, Monday squeeze: "Tomorrow BTC pushes to $51,000 as the weekend short squeeze spills into Monday, with the $48,767 high giving way and stops above it fueling the move. The call is dead on a daily close below $46,000."
+8. Short $43k, failed $50k: "Tomorrow BTC drops to $43,000 as the $50,000 level that broke on Friday now caps the rebound as resistance, and sellers reload into strength. The call is dead if BTC closes above $50,000."
+9. Long $49,000, grind up: "Tomorrow BTC grinds up to $49,000 as buyers defend $46,500 and the market keeps repairing the damage from the $40,875 washout one level at a time. The call is dead if BTC trades below $46,500."
+10. Short $44,500, volume fade: "Tomorrow BTC slides to $44,500 as the rebound's volume fades and the $48,767 high holds, leaving the weekend's dip buyers trapped above $47,000. The call is dead if BTC closes above $48,800."
+
+## Tournament (head-to-head, A vs B and B vs A, judge criteria: on-subject, concrete invalidation, committed direction/path, specific 24h catalyst, one coherent thesis)
+- Round 1: 1 beats 9 (same thesis, 1 names the exact catalyst + the $50k target and a cleaner invalidation; 9's "grind" is vaguer). 2 beats 7 ($52k squeeze thesis is bolder and its invalidation is intraday-concrete; 7's stop-run story is thinner). 3 beats 10 (3 names the exact rejection level $48,767 and a mechanism; 10 leans on "volume fades", less checkable). 4 beats 6 (4's dip-buying mechanism with a defended level is a fuller thesis; 6 is mostly "momentum chases"). 5 beats 8 (5 commits to a full round-trip thesis with a named mechanism; 8's resistance-flip is plausible but its target is looser).
+- Round 2: 1 beats 4 ($50k round-number target + named statement catalyst beats $49,500 dip-buying; both concrete, 1's catalyst is a named event). 2 beats 5 (2's squeeze has a live mechanism in a thin Monday book; 5's dead-cat claim fights the tape with no named trigger). 3 beats 1? No: 3 vs 1 — 1 wins: both name exact levels, but 1's catalyst (the Anthropic-OpenAI statement clearing the fear that caused the crash) is a named, dated, 24h-plausible driver, while 3's "buyers exhausted" is an assertion without a named event. 2 vs 3 — 2 wins: squeeze thesis rides the observed +7% rebound; 3 fights it.
+- Final: 1 vs 2 — 1 wins. Both commit to a direction and a target with concrete invalidation. 1's catalyst is a specific named event (the Anthropic-OpenAI statement) tied directly to the crash that created the setup, and its invalidation ($45,850 daily close) is the exact December 7 low, a clean checkable line. 2's squeeze is plausible but its catalyst is generic ("shorts forced to cover") and its invalidation ($46,000 intraday) is a round number with no anchor in the actual price structure. 1 is the sharpest single thesis.
+
+## Winner
+Candidate 1. Entry text (byte-for-byte in main.ts):
+"Tomorrow BTC runs to $50,000 as the relief rebound off Saturday's $40,875 washout keeps squeezing shorts, after the Anthropic-OpenAI statement cleared the AI-security fear that triggered the crash. The call is dead on a daily close below $45,850, the December 7 low."
