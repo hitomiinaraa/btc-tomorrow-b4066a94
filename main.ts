@@ -1,3 +1,4 @@
+// Sharp call: direction, one catalyst, one exact invalidation.
 // BTC Tomorrow: Sharpest Price Call Wins
 // Writes the winning call (2 sentences, 266 chars) to /output/entry.txt.
 // The call is a fixed text, written by the build agent from live price data
